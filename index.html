@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="styles.css">
+    <script src="https://kit.fontawesome.com/f6c7b2b149.js" crossorigin="anonymous"></script>
+    <title>Document</title>
+</head>
+<body>
+    <div class="calculator">
+        <div class="calculation">
+            <div class="display">
+                <input type="text" id="input" placeholder="0" disabled>
+            </div>
+            <div class="buttons">
+                <button data-number="C" id="clear" class="button operator">C</button>
+                <button data-number="plus" id="plus" class="button operator">+</button>
+                <button data-number="multiply" id="multiply" class="button operator">*</button>
+                <button data-number="cancel" id="cancel" class="button operator">x</button>
+                <button data-number="1" class="btn button">1</button>
+                <button data-number="2" class="btn button">2</button>
+                <button data-number="3" class="btn button">3</button>
+                <button data-number="minus" id="minus" class="button operator">-</button>
+                <button data-number="4" class="btn button">4</button>
+                <button data-number="5" class="btn button">5</button>
+                <button data-number="6" class="btn button">6</button>
+                <button data-number="divide" id="divide" class="button operator">/</button>
+                <button data-number="7" class="btn button">7</button>
+                <button data-number="8" class="btn button">8</button>
+                <button data-number="9" class="btn button">9</button>
+                <button data-number="equals" id="equals" class="button operator">=</button>
+                <button data-number="Percentage" id="percentage" class="button operator">%</button>
+                <button data-number="0" class="btn button">0</button>
+                <button data-number="decimal" id="decimal" class="btn button">.</button>
+
+            </div>
+        </div>
+        <div class="history">
+            <h2 id="historyTitle">History</h2>
+            <div id="historyContent"></div>
+        </div>
+    </div>
+</body>
+</html>
