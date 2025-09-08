@@ -26,12 +26,32 @@ body {
     grid-column: span 4;
 }
 
+/* History styling */
+.history {
+  color: white;                /* ensure text is visible on dark background */
+  padding: 12px;
+  overflow-y: auto;
+  max-height: 420px;          /* scroll when many entries */
+  background: transparent;
+}
+
+.history-entry {
+  color: white;
+  padding: 8px 10px;
+  font-size: 14px;
+  border-bottom: 1px solid rgba(255,255,255,0.06);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+
 #historyTitle {
     color: white;
     text-align: center;
 }
 
-.display input {
+#display input {
     width: 100%;
     padding: 15px 10px;
     font-size: 35px;
